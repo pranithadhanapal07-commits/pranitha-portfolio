@@ -1,0 +1,930 @@
+
+/* =====================================================
+   PRANITHA DHANAPAL - PERSONAL PORTFOLIO
+   DESIGN: BLUE & WHITE | CLEAN | ELEGANT | RESPONSIVE
+===================================================== */
+
+/* GOOGLE FONTS */
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap');
+
+
+/* =====================================================
+   1. GLOBAL SETTINGS
+===================================================== */
+
+:root {
+    --background: #EAF4FC;
+    --white: #FFFFFF;
+    --primary: #5797CC;
+    --primary-dark: #347DB7;
+    --soft-blue: #BFDDF2;
+    --light-blue: #DCEEFF;
+    --navy: #263F56;
+    --text: #40566B;
+    --muted: #71869A;
+    --border: #D9E8F4;
+
+    --shadow: 0 8px 25px rgba(45, 91, 130, 0.07);
+    --shadow-hover: 0 12px 30px rgba(45, 91, 130, 0.12);
+
+    --radius: 16px;
+    --transition: 0.3s ease;
+}
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+}
+
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--background);
+    color: var(--text);
+    line-height: 1.7;
+    overflow-x: hidden;
+}
+
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+
+button {
+    font-family: inherit;
+    cursor: pointer;
+}
+
+
+section {
+    padding: 85px 8%;
+}
+
+
+.container {
+    width: 100%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+
+/* =====================================================
+   2. NAVIGATION BAR
+===================================================== */
+
+header {
+    width: 100%;
+    background: rgba(255, 255, 255, 0.96);
+    border-bottom: 1px solid var(--border);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+
+.navbar {
+    max-width: 1400px;
+    margin: auto;
+    padding: 17px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+
+.logo {
+    font-size: 23px;
+    font-weight: 800;
+    color: var(--navy);
+    letter-spacing: -0.8px;
+}
+
+
+.logo span {
+    color: var(--primary);
+}
+
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    list-style: none;
+}
+
+
+.nav-links a {
+    color: var(--text);
+    font-size: 13px;
+    font-weight: 600;
+    transition: var(--transition);
+}
+
+
+.nav-links a:hover {
+    color: var(--primary-dark);
+}
+
+
+.menu-toggle {
+    display: none;
+    background: var(--light-blue);
+    color: var(--navy);
+    border: none;
+    border-radius: 8px;
+    padding: 8px 12px;
+    font-size: 21px;
+}
+
+
+/* =====================================================
+   3. HERO SECTION
+===================================================== */
+
+.hero {
+    min-height: 610px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 55px;
+    padding-top: 75px;
+    padding-bottom: 75px;
+}
+
+
+.hero-content {
+    flex: 1.2;
+}
+
+
+.hero-content .intro {
+    display: inline-block;
+    color: var(--primary-dark);
+    background: var(--light-blue);
+    padding: 7px 17px;
+    border-radius: 30px;
+    font-size: 13px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+
+.hero-content h1 {
+    font-family: 'Playfair Display', serif;
+    color: var(--navy);
+    font-size: clamp(42px, 5vw, 65px);
+    line-height: 1.15;
+    margin-bottom: 18px;
+    letter-spacing: -1px;
+}
+
+
+.hero-content h1 span {
+    color: var(--primary-dark);
+}
+
+
+.hero-content h2 {
+    color: var(--text);
+    font-size: 19px;
+    font-weight: 600;
+    margin-bottom: 18px;
+}
+
+
+.hero-content p {
+    max-width: 550px;
+    color: var(--muted);
+    font-size: 16px;
+    margin-bottom: 28px;
+}
+
+
+.hero-buttons {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 14px;
+}
+
+
+.btn {
+    display: inline-block;
+    padding: 12px 25px;
+    border-radius: 9px;
+    font-size: 14px;
+    font-weight: 700;
+    transition: var(--transition);
+}
+
+
+.btn-primary {
+    background: var(--primary);
+    color: var(--white);
+    border: 1px solid var(--primary);
+}
+
+
+.btn-primary:hover {
+    background: var(--primary-dark);
+    transform: translateY(-3px);
+}
+
+
+.btn-outline {
+    color: var(--navy);
+    background: var(--white);
+    border: 1px solid var(--primary);
+}
+
+
+.btn-outline:hover {
+    background: var(--light-blue);
+    transform: translateY(-3px);
+}
+
+
+.hero-image {
+    flex: 0.8;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.hero-image img {
+    width: 330px;
+    height: 390px;
+    object-fit: cover;
+    object-position: center top;
+    border-radius: 45% 45% 20px 20px;
+    border: 8px solid var(--white);
+    box-shadow: var(--shadow-hover);
+}
+
+
+/* =====================================================
+   4. SOCIAL LINKS
+===================================================== */
+
+.social-links {
+    display: flex;
+    gap: 18px;
+    margin-top: 28px;
+    flex-wrap: wrap;
+}
+
+
+.social-links a {
+    color: var(--navy);
+    font-size: 14px;
+    font-weight: 600;
+    transition: var(--transition);
+}
+
+
+.social-links a:hover {
+    color: var(--primary-dark);
+    transform: translateY(-2px);
+}
+
+
+/* =====================================================
+   5. SECTION HEADINGS
+===================================================== */
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 48px;
+}
+
+
+.section-heading h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(30px, 4vw, 40px);
+    color: var(--navy);
+    margin-bottom: 10px;
+}
+
+
+.section-heading h2 span {
+    color: var(--primary-dark);
+}
+
+
+.section-heading p {
+    color: var(--muted);
+    font-size: 15px;
+}
+
+
+/* =====================================================
+   6. ABOUT SECTION
+===================================================== */
+
+.about {
+    background: var(--white);
+}
+
+
+.about-content {
+    max-width: 900px;
+    margin: auto;
+    background: var(--background);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 35px;
+}
+
+
+.about-content p {
+    color: var(--text);
+    font-size: 16px;
+    margin-bottom: 15px;
+}
+
+
+.about-content strong {
+    color: var(--navy);
+}
+
+
+/* =====================================================
+   7. EDUCATION SECTION
+===================================================== */
+
+.education-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+
+.education-card {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 28px;
+    box-shadow: var(--shadow);
+    transition: var(--transition);
+}
+
+
+.education-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-hover);
+}
+
+
+.education-card h3 {
+    color: var(--navy);
+    font-size: 19px;
+    margin-bottom: 10px;
+}
+
+
+.education-card p {
+    color: var(--muted);
+    font-size: 14px;
+    margin-bottom: 7px;
+}
+
+
+/* =====================================================
+   8. SKILLS SECTION
+===================================================== */
+
+.skills {
+    background: var(--white);
+}
+
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+
+.skill-card {
+    background: var(--background);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 25px;
+    transition: var(--transition);
+}
+
+
+.skill-card:hover {
+    transform: translateY(-5px);
+    background: var(--light-blue);
+}
+
+
+.skill-card h3 {
+    color: var(--navy);
+    font-size: 18px;
+    margin-bottom: 14px;
+}
+
+
+.skill-card p {
+    color: var(--text);
+    font-size: 14px;
+}
+
+
+/* =====================================================
+   9. PROJECTS SECTION
+===================================================== */
+
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+
+.project-card {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 28px;
+    box-shadow: var(--shadow);
+    display: flex;
+    flex-direction: column;
+    transition: var(--transition);
+}
+
+
+.project-card:hover {
+    transform: translateY(-7px);
+    box-shadow: var(--shadow-hover);
+}
+
+
+.project-card h3 {
+    color: var(--navy);
+    font-size: 20px;
+    margin-bottom: 13px;
+}
+
+
+.project-card p {
+    color: var(--muted);
+    font-size: 14px;
+    margin-bottom: 18px;
+}
+
+
+.project-card a {
+    color: var(--primary-dark);
+    font-size: 14px;
+    font-weight: 700;
+    margin-top: auto;
+}
+
+
+.project-card a:hover {
+    text-decoration: underline;
+}
+
+
+/* =====================================================
+   10. ACHIEVEMENTS AND HACKATHONS
+===================================================== */
+
+.achievements {
+    background: var(--white);
+}
+
+
+.certifications-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+
+.certificate-card {
+    background: var(--background);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 24px;
+    transition: var(--transition);
+}
+
+
+.certificate-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow);
+}
+
+
+.certificate-card h3 {
+    color: var(--navy);
+    font-size: 17px;
+    margin-bottom: 10px;
+}
+
+
+.certificate-card p {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+
+/* =====================================================
+   11. PROFESSIONAL MEMBERSHIP AND LEARNING
+===================================================== */
+
+.recognition-card {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 28px;
+    margin-bottom: 22px;
+    box-shadow: var(--shadow);
+    transition: var(--transition);
+}
+
+
+.recognition-card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-hover);
+}
+
+
+.recognition-card h3 {
+    color: var(--navy);
+    font-size: 19px;
+    margin-bottom: 10px;
+}
+
+
+.recognition-card p {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+
+/* =====================================================
+   12. RESUME SECTION
+===================================================== */
+
+.resume {
+    background: var(--white);
+    text-align: center;
+}
+
+
+.resume-content {
+    max-width: 750px;
+    margin: auto;
+    background: var(--background);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 45px 25px;
+}
+
+
+.resume-content h2 {
+    font-family: 'Playfair Display', serif;
+    color: var(--navy);
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+
+.resume-content p {
+    color: var(--muted);
+    margin-bottom: 25px;
+}
+
+
+/* =====================================================
+   13. CONTACT SECTION
+===================================================== */
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    max-width: 850px;
+    margin: auto;
+}
+
+
+.contact-card {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 25px;
+    text-align: center;
+    transition: var(--transition);
+}
+
+
+.contact-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow);
+}
+
+
+.contact-card h3 {
+    color: var(--navy);
+    font-size: 17px;
+    margin-bottom: 8px;
+}
+
+
+.contact-card p,
+.contact-card a {
+    color: var(--primary-dark);
+    font-size: 14px;
+    overflow-wrap: anywhere;
+}
+
+
+/* =====================================================
+   14. FOOTER
+===================================================== */
+
+footer {
+    background: var(--navy);
+    color: var(--white);
+    padding: 28px 8%;
+    text-align: center;
+}
+
+
+.footer-content p {
+    font-size: 13px;
+    color: #DCEEFF;
+    margin: 5px 0;
+}
+
+
+.footer-content a {
+    color: var(--white);
+}
+
+
+.footer-content a:hover {
+    color: var(--soft-blue);
+}
+
+
+/* =====================================================
+   15. GENERAL HOVER EFFECTS
+===================================================== */
+
+a,
+button,
+.project-card,
+.skill-card,
+.education-card,
+.contact-card,
+.certificate-card {
+    -webkit-tap-highlight-color: transparent;
+}
+
+
+a:focus-visible,
+button:focus-visible {
+    outline: 3px solid var(--primary-dark);
+    outline-offset: 4px;
+}
+
+
+/* =====================================================
+   16. TABLET RESPONSIVE DESIGN
+===================================================== */
+
+@media screen and (max-width: 1050px) {
+
+    section {
+        padding: 70px 6%;
+    }
+
+    .navbar {
+        padding-left: 6%;
+        padding-right: 6%;
+    }
+
+    .nav-links {
+        gap: 14px;
+    }
+
+    .nav-links a {
+        font-size: 12px;
+    }
+
+    .projects-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .certifications-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+/* =====================================================
+   17. MOBILE RESPONSIVE DESIGN
+===================================================== */
+
+@media screen and (max-width: 760px) {
+
+    section {
+        padding: 60px 6%;
+    }
+
+    .navbar {
+        padding: 15px 6%;
+    }
+
+    .logo {
+        font-size: 21px;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background: var(--white);
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0;
+        padding: 12px 6% 20px;
+        border-bottom: 1px solid var(--border);
+        box-shadow: var(--shadow);
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .nav-links li {
+        width: 100%;
+    }
+
+    .nav-links a {
+        display: block;
+        width: 100%;
+        padding: 12px 0;
+        font-size: 14px;
+    }
+
+    .hero {
+        flex-direction: column-reverse;
+        text-align: center;
+        gap: 35px;
+        padding-top: 50px;
+        padding-bottom: 60px;
+    }
+
+    .hero-content {
+        width: 100%;
+    }
+
+    .hero-content p {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hero-buttons,
+    .social-links {
+        justify-content: center;
+    }
+
+    .hero-image img {
+        width: 250px;
+        height: 290px;
+    }
+
+    .education-grid,
+    .skills-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .projects-grid,
+    .certifications-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+
+/* =====================================================
+   18. SMALL MOBILE DEVICES
+===================================================== */
+
+@media screen and (max-width: 480px) {
+
+    section {
+        padding: 50px 5%;
+    }
+
+    .hero-content h1 {
+        font-size: 39px;
+    }
+
+    .hero-content h2 {
+        font-size: 16px;
+    }
+
+    .hero-content p {
+        font-size: 14px;
+    }
+
+    .hero-image img {
+        width: 220px;
+        height: 260px;
+    }
+
+    .btn {
+        padding: 11px 17px;
+        font-size: 13px;
+    }
+
+    .section-heading {
+        margin-bottom: 30px;
+    }
+
+    .section-heading h2 {
+        font-size: 30px;
+    }
+
+    .about-content {
+        padding: 23px;
+    }
+
+    .education-grid,
+    .skills-grid,
+    .projects-grid,
+    .certifications-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .education-card,
+    .skill-card,
+    .project-card,
+    .certificate-card,
+    .recognition-card {
+        padding: 22px;
+    }
+
+    .resume-content {
+        padding: 35px 20px;
+    }
+
+}
+
+
+/* =====================================================
+   19. REDUCED MOTION ACCESSIBILITY
+===================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+    }
+
+}
